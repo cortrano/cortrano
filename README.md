@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 I,m Ilya from Moscow, Russia 🏙️
-25 y.o.
+26 y.o.
 - ⚒️ I’m currently working as Flutter Developer at Vibe Games
 - 👻 I’m working on co-op horror game using Godot
 - 📱 Flutter Developer
